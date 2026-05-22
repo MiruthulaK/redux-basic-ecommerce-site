@@ -1,4 +1,4 @@
-"homepage": "https://Miruthula-GnapiTech.github.io/YOUR_REPO_NAME"
+"homepage": "https://Miruthula-GnapiTech.github.io/my-react-app"
 
 {
   "name": "rtk-shop",
@@ -11,6 +11,12 @@
     "lint": "eslint .",
     "preview": "vite preview"
   },
+  "scripts": {
+  "start": "vite", 
+  "build": "vite build",
+  "predeploy": "npm run build",
+  "deploy": "gh-pages -d dist"
+}
   "dependencies": {
     "@reduxjs/toolkit": "^2.12.0",
     "react": "^19.2.6",
